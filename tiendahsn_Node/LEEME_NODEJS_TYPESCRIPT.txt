@@ -1,0 +1,16 @@
+1. instalamos el TS en proyetode node : (abrimos consola de Node y ponemos) 
+
+    npm install typescript --save-dev <--- en el paquete hay una herramienta: tsc que traduciremos el codigo de TS a JsonPipe
+                                           para ejecutar esta herramienta --> npx tsc....
+
+
+2. una vez instalado inicializamos proyecto Typescript dentro de node ---> npx tsc --init (crea un directorio tsconfig.json)
+es un JSON ocn opciones de configuracion del lenguaje TS
+
+3. cada vez que instalas un paquete de node debes instalar de pues el paquete extra para los tipos en typescript del mismo
+ej:
+    -instalamos express :  npm install express --save
+                           npm install @types/express --save-dev
+
+    -instalamos mongoose : npm install mongoose
+                           npm install @types/mongoose --save-dev
